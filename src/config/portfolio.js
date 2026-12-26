@@ -15,7 +15,7 @@ export const siteConfig = {
   about:
     "I build scalable web apps with the MERN stack and Next.js, with secure REST APIs and Docker. I'm exploring LLMs, RAG and AI Agents, wiring LLM APIs into smart, prompt-driven features using LangChain, pgvector and Ollama.",
   resumeLink:
-    "https://drive.google.com/file/d/1iBs92xiLx91MNOP13ZWK2yL1SA5gBQId/view?usp=sharing",
+    "https://drive.google.com/file/d/17ztLn_IW9aFiIWM61KzYayP0dymzLIi3/view?usp=sharing",
 };
 
 export const contactInfo = {
