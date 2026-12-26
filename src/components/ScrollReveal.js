@@ -25,9 +25,7 @@ export default function ScrollReveal() {
 
     revealElements.forEach((element) => observer.observe(element));
 
-    return () => {
-      revealElements.forEach((element) => observer.unobserve(element));
-    };
+    return () => observer.disconnect();
   }, []);
 
   return null;

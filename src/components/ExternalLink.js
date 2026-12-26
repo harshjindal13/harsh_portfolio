@@ -1,0 +1,10 @@
+/**
+ * A link that opens in a new tab
+ */
+export default function ExternalLink({ children, ...props }) {
+  return (
+    <a {...props} target="_blank" rel="noopener noreferrer">
+      {children}
+    </a>
+  );
+}

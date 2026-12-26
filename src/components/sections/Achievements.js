@@ -1,3 +1,4 @@
+import ExternalLink from "@/components/ExternalLink";
 import { achievements } from "@/config/portfolio";
 
 export default function Achievements() {
@@ -5,21 +6,19 @@ export default function Achievements() {
     <section id="achievements" className="section reveal">
       <h2 className="sectionTitle">Achievements</h2>
       <div className="achList">
-        {achievements.map((a, i) => (
-          <div key={i} className="achItem">
-            <div className="achRank">{a.rank}</div>
+        {achievements.map((achievement) => (
+          <div key={achievement.title} className="achItem">
+            <div className="achRank">{achievement.rank}</div>
             <div className="achBody">
-              <div className="achTitle">{a.title}</div>
-              <div className="achDesc">{a.desc}</div>
-              {a.link && (
-                <a
-                  href={a.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
+              <div className="achTitle">{achievement.title}</div>
+              <div className="achDesc">{achievement.desc}</div>
+              {achievement.link && (
+                <ExternalLink
+                  href={achievement.link}
                   className="achLink"
                 >
-                  {a.linkText} →
-                </a>
+                  {achievement.linkText} →
+                </ExternalLink>
               )}
             </div>
           </div>

@@ -22,15 +22,7 @@ const inter = Inter({
 export const metadata = {
   title: siteConfig.title,
   description: siteConfig.description,
-  keywords: [
-    "Harsh Jindal",
-    "Portfolio",
-    "Full Stack Developer",
-    "Backend Developer",
-    "MERN",
-    "Next.js",
-    "AI Agents",
-  ],
+  keywords: siteConfig.keywords,
   authors: [{ name: siteConfig.name }],
 };
 

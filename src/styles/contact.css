@@ -23,7 +23,7 @@
 }
 
 .contactRow:hover {
-  border-color: #404040;
+  border-color: var(--border-hover);
   color: var(--text);
   background: var(--bg-elev);
 }

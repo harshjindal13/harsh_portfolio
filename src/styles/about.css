@@ -11,7 +11,7 @@
 }
 
 .eduCard:hover {
-  border-color: #404040;
+  border-color: var(--border-hover);
 }
 
 .eduIcon {
@@ -67,7 +67,7 @@
 }
 
 .statCard:hover {
-  border-color: #404040;
+  border-color: var(--border-hover);
 }
 
 .statNumber {
@@ -89,19 +89,6 @@
 
 @media (max-width: 480px) {
   .aboutStats {
-    grid-template-columns: 1fr;
-  }
-}
-
-.codingProfiles {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-  margin-top: 12px;
-}
-
-@media (max-width: 480px) {
-  .codingProfiles {
     grid-template-columns: 1fr;
   }
 }

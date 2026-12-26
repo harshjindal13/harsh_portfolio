@@ -1,3 +1,4 @@
+import ExternalLink from "@/components/ExternalLink";
 import { siteConfig } from "@/config/portfolio";
 
 export default function Hero() {
@@ -13,16 +14,14 @@ export default function Hero() {
         </div>
       </div>
       <div className="heroActions">
-        <a
+        <ExternalLink
           href={siteConfig.resumeLink}
-          target="_blank"
-          rel="noopener noreferrer"
           aria-label="View Resume"
           title="Resume"
           className="heroResume"
         >
           <i className="fas fa-file-alt" style={{ fontSize: "1.25rem" }}></i>
-        </a>
+        </ExternalLink>
       </div>
     </section>
   );

@@ -5,12 +5,22 @@
  * The website will automatically reflect the changes.
  */
 
+const email = "harshjindal955@gmail.com";
+
 export const siteConfig = {
   name: "Harsh Jindal",
-  initials: "HJ",
   title: "Harsh Jindal",
   description:
     "Harsh Jindal - Full-Stack Developer and Computer Science student building web apps with the MERN stack and Next.js, exploring LLMs, RAG and AI Agents.",
+  keywords: [
+    "Harsh Jindal",
+    "Portfolio",
+    "Full Stack Developer",
+    "Backend Developer",
+    "MERN",
+    "Next.js",
+    "AI Agents",
+  ],
   tagline: "Full-Stack Developer • LLMs, RAG & AI Agents",
   about:
     "I build scalable web apps with the MERN stack and Next.js, with secure REST APIs and Docker. I'm exploring LLMs, RAG and AI Agents, wiring LLM APIs into smart, prompt-driven features using LangChain, pgvector and Ollama.",
@@ -19,7 +29,7 @@ export const siteConfig = {
 };
 
 export const contactInfo = {
-  email: "harshjindal955@gmail.com",
+  email,
 };
 
 export const socialLinks = [
@@ -37,7 +47,7 @@ export const socialLinks = [
   },
   {
     platform: "email",
-    url: "mailto:harshjindal955@gmail.com",
+    url: `mailto:${email}`,
     icon: "fas fa-envelope",
     label: "Email",
   },
@@ -46,21 +56,6 @@ export const socialLinks = [
 // Add entries to show them in the bottom dock, for example:
 // { platform: "LeetCode", rating: "150+ solved", url: "https://leetcode.com/u/<username>/" }
 export const codingProfiles = [];
-
-export const navLinks = [
-  { href: "#home", label: "Home" },
-  { href: "#about", label: "About" },
-  { href: "#experience", label: "Experience" },
-  { href: "#projects", label: "Projects" },
-  { href: "#achievements", label: "Achievements" },
-  { href: "#skills", label: "Skills" },
-  { href: "#contact", label: "Contact" },
-];
-
-export const aboutStats = [
-  { number: "150+", label: "DSA Problems on LeetCode" },
-  { number: "3", label: "Featured Projects" },
-];
 
 export const education = [
   {
@@ -116,6 +111,11 @@ export const projects = [
   },
 ];
 
+export const aboutStats = [
+  { number: "150+", label: "DSA Problems on LeetCode" },
+  { number: String(projects.length), label: "Featured Projects" },
+];
+
 export const achievements = [
   {
     rank: "150+",
@@ -136,32 +136,26 @@ export const achievements = [
 export const skillCategories = [
   {
     title: "Languages",
-    icon: "fas fa-code",
     skills: ["Java", "Python", "JavaScript", "TypeScript", "SQL", "HTML", "CSS"],
   },
   {
     title: "Frameworks & Libraries",
-    icon: "fas fa-laptop-code",
     skills: ["React", "Next.js", "Node.js", "Express.js", "Socket.IO", "WebSockets", "REST APIs", "Spring Boot"],
   },
   {
     title: "Databases & ORM",
-    icon: "fas fa-database",
     skills: ["MongoDB", "PostgreSQL", "pgvector", "Prisma"],
   },
   {
     title: "Cloud & DevOps",
-    icon: "fas fa-cloud",
     skills: ["AWS", "Docker", "GKE", "CI/CD", "GitHub Actions", "Nginx"],
   },
   {
     title: "AI/ML & Generative AI",
-    icon: "fas fa-brain",
     skills: ["Scikit-learn", "LangChain", "LangGraph", "RAG", "AI Agents", "Prompt Engineering", "Ollama", "n8n"],
   },
   {
     title: "Tools & Platforms",
-    icon: "fas fa-tools",
     skills: ["Git", "GitHub", "Windows", "Linux"],
   },
 ];

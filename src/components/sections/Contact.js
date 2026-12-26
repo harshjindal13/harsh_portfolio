@@ -1,6 +1,11 @@
-"use client";
-
+import ExternalLink from "@/components/ExternalLink";
 import { contactInfo, socialLinks } from "@/config/portfolio";
+
+// The address has its own row, built from contactInfo
+const profileLinks = socialLinks.filter((link) => link.platform !== "email");
+
+// "https://www.github.com/name" -> "github.com/name"
+const displayUrl = (url) => url.replace(/^https:\/\/(www\.)?/, "");
 
 export default function Contact() {
   return (
@@ -15,19 +20,15 @@ export default function Contact() {
           <i className="fas fa-envelope contactIcon"></i>
           <span>{contactInfo.email}</span>
         </a>
-        {socialLinks
-          .filter((link) => link.platform !== "email")
-          .map((link) => (
-            <a
-              key={link.platform}
-              href={link.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="contactRow"
-            >
-              <i className={`${link.icon} contactIcon`}></i>
-              <span>{link.url.replace(/^https:\/\/(www\.)?/, "")}</span>
-            </a>
+        {profileLinks.map((link) => (
+          <ExternalLink
+            key={link.platform}
+            href={link.url}
+            className="contactRow"
+          >
+            <i className={`${link.icon} contactIcon`}></i>
+            <span>{displayUrl(link.url)}</span>
+          </ExternalLink>
           ))}
       </div>
     </section>

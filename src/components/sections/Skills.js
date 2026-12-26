@@ -1,63 +1,19 @@
 import { skillCategories } from "@/config/portfolio";
-
-const ICON_SLUGS = {
-  "C++": "cplusplus",
-  Python: "python",
-  JavaScript: "javascript",
-  TypeScript: "typescript",
-  HTML: "html5",
-  CSS: "css",
-  Java: "openjdk",
-  "Node.js": "nodedotjs",
-  "Socket.IO": "socketdotio",
-  "Spring Boot": "springboot",
-  GKE: "googlecloud",
-  "GitHub Actions": "githubactions",
-  "Scikit-learn": "scikitlearn",
-  LangChain: "langchain",
-  Ollama: "ollama",
-  n8n: "n8n",
-  Linux: "linux",
-  React: "react",
-  "Next.js": "nextdotjs",
-  "Express.js": "express",
-  Hono: "hono",
-  Vite: "vite",
-  Prisma: "prisma",
-  NextAuth: "nextdotjs",
-  WebSocket: "socketdotio",
-  WebRTC: "webrtc",
-  Supabase: "supabase",
-  Appwrite: "appwrite",
-  PostgreSQL: "postgresql",
-  NeonDB: "neon",
-  MongoDB: "mongodb",
-  Redis: "redis",
-  Docker: "docker",
-  Cloudflare: "cloudflare",
-  Nginx: "nginx",
-  "CI/CD": "githubactions",
-  Git: "git",
-  GitHub: "github",
-  Postman: "postman",
-  Vercel: "vercel",
-  Cloudinary: "cloudinary",
-  Render: "render",
-};
+import { skillIconSlugs } from "@/config/skillIcons";
 
 export default function Skills() {
   return (
     <section id="skills" className="section reveal">
       <h2 className="sectionTitle">Skills</h2>
       <div className="skillsList">
-        {skillCategories.map((cat, i) => (
-          <div key={i} className="skillRow">
+        {skillCategories.map((cat) => (
+          <div key={cat.title} className="skillRow">
             <div className="skillRowTitle">{cat.title}</div>
             <div className="skillTags">
-              {cat.skills.map((skill, j) => {
-                const slug = ICON_SLUGS[skill];
+              {cat.skills.map((skill) => {
+                const slug = skillIconSlugs[skill];
                 return (
-                  <span key={j}>
+                  <span key={skill}>
                     {slug && (
                       <img
                         className="skillIcon"

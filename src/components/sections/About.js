@@ -1,3 +1,4 @@
+import ExternalLink from "@/components/ExternalLink";
 import { aboutStats, education, siteConfig } from "@/config/portfolio";
 
 export default function About() {
@@ -22,7 +23,7 @@ export default function About() {
       ))}
 
       <div className="aboutStats">
-        {aboutStats.map((stat, i) => {
+        {aboutStats.map((stat) => {
           const inner = (
             <>
               <span className="statNumber">{stat.number}</span>
@@ -30,23 +31,20 @@ export default function About() {
             </>
           );
           return stat.link ? (
-            <a
-              key={i}
+            <ExternalLink
+              key={stat.label}
               href={stat.link}
-              target="_blank"
-              rel="noopener noreferrer"
               className="statCard"
             >
               {inner}
-            </a>
+            </ExternalLink>
           ) : (
-            <div key={i} className="statCard">
+            <div key={stat.label} className="statCard">
               {inner}
             </div>
           );
         })}
       </div>
-
     </section>
   );
 }
