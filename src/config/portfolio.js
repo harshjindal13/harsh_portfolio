@@ -28,33 +28,32 @@ export const siteConfig = {
     "https://drive.google.com/file/d/17ztLn_IW9aFiIWM61KzYayP0dymzLIi3/view?usp=sharing",
 };
 
-export const contactInfo = {
-  email,
-};
-
+// Links appear in the bottom dock and the contact section.
+// `color` is the dock's hover colour.
 export const socialLinks = [
   {
-    platform: "github",
-    url: "https://github.com/harshjindal13",
-    icon: "fab fa-github",
     label: "GitHub",
+    href: "https://github.com/harshjindal13",
+    icon: "fab fa-github",
+    color: "#ffffff",
   },
   {
-    platform: "linkedin",
-    url: "https://www.linkedin.com/in/harshjindal13",
-    icon: "fab fa-linkedin-in",
     label: "LinkedIn",
-  },
-  {
-    platform: "email",
-    url: `mailto:${email}`,
-    icon: "fas fa-envelope",
-    label: "Email",
+    href: "https://www.linkedin.com/in/harshjindal13",
+    icon: "fab fa-linkedin-in",
+    color: "#0a66c2",
   },
 ];
 
+export const emailLink = {
+  label: "Email",
+  href: `mailto:${email}`,
+  icon: "fas fa-envelope",
+  color: "#ea4335",
+};
+
 // Add entries to show them in the bottom dock, for example:
-// { platform: "LeetCode", rating: "150+ solved", url: "https://leetcode.com/u/<username>/" }
+// { label: "LeetCode", abbr: "LC", color: "#ffa116", rating: "150+ solved", href: "https://leetcode.com/u/<username>/" }
 export const codingProfiles = [];
 
 export const education = [

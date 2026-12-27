@@ -9,16 +9,11 @@ All details live in `src/config/portfolio.js`. The resume link is `resumeLink` i
 ## Project structure
 
 ```
-public/              static assets served as is
+public/          static assets served as is
 src/
-  app/               layout, page and tab icon
-  components/
-    layout/          Navbar, Footer
-    sections/        one component per page section
-    ExternalLink.js  link that opens in a new tab
-    ScrollReveal.js  fade-in on scroll
-  config/            site content (portfolio.js) and skill icons
-  styles/            one stylesheet per area, imported in app/layout.js
+  app/           page (all sections), layout, styles and tab icon
+  components/    Dock, SmartLink and the development-only toolbar
+  config/        site content (portfolio.js) and skill icons
 ```
 
 ## Running locally

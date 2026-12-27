@@ -5,13 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
-    "@calcom/embed-react": "^1.5.3",
-    "border-beam": "^1.4.1",
-    "marked": "^18.0.7",
     "next": "16.1.1",
     "react": "19.2.3",
     "react-dom": "19.2.3"
